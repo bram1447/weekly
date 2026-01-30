@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "generated_at": "2026-01-30T12:00:00Z",
+    "week_label": "Week of 30 Jan 2026",
+    "version": 1
+  },
+
+  "team": {
+    "name": "TSV Muenchen Ost",
+    "league": "Kreisliga Muenchen 2"
+  },
+
+  "match": {
+    "opponent": "FC Alte Haide DSC",
+    "venue": "Away",
+    "date": "26 October 2024",
+    "result": "Won 2-1",
+    "referee": "Jesper Swoboda",
+    "attendance": 26,
+    "attendance_note": "Below average",
+    "goals": [
+      { "minute": 19, "team": "TSV Muenchen Ost", "scorer": "Tobias Knobloch", "score_after": "0-1" },
+      { "minute": 55, "team": "TSV Muenchen Ost", "scorer": "Finn Friedrich", "score_after": "0-2" },
+      { "minute": 74, "team": "FC Alte Haide DSC", "scorer": "Marko Panic", "score_after": "1-2" }
+    ]
+  },
+
+  "next_opponent": {
+    "name": "SV Muenchen West",
+    "team_rating": 65,
+    "tags": {
+      "attack": "Above Average Attack",
+      "defence": "Above Average Defence",
+      "support": "Above Average Support"
+    },
+    "goals_scored": 22,
+    "goals_conceded": 18
+  },
+
+  "ai": {
+    "previous_match": [
+      "Goal timings (19', 55') suggest strong transition/pressing sequences.",
+      "After 74' (1-2), control dropped: focus on late-game game management and second balls.",
+      "Next session: box defending vs crosses + protect central transitions when leading."
+    ],
+    "opponent": [
+      "High GF/GA profile: expect transitions and chances both ways.",
+      "Pressing can force errors—set traps in wide build-up and counter-press quickly.",
+      "Exploit space behind fullbacks with fast switches and diagonal runs."
+    ],
+    "players": [
+      "Top impact: Rothaug + Player X drive output—prioritize service into the box.",
+      "Midfield contributes, but manage high-risk players to avoid availability drops.",
+      "When leading, keep rest-defence compact to reduce counters."
+    ],
+    "injury": [
+      "High risk: Stefan Huber, Player X — minutes cap and monitor warm-up sprints.",
+      "Avoid sudden load spikes; plan earlier subs if intensity rises.",
+      "Use risk distribution to guide rotation in congested weeks."
+    ]
+  },
+
+  "charts": {
+    "momentum": {
+      "minutes": [0,1,2,3,4,5,6,7,8,9,10],
+      "values":  [0.00,0.03,0.05,0.04,0.06,0.07,0.05,0.02,0.01,0.00,0.02]
+    },
+    "opponent_gf_ga": { "gf": 22, "ga": 18 },
+
+    "top_ratings": {
+      "players": ["Niklas Rothaug","Player X","Tobias Becker","Ismail Ben Ali","Steffen Becker","Harun Nizam"],
+      "ratings": [100,94,80,80,67,65]
+    },
+
+    "injury_risk_distribution": { "low": 2, "average": 8, "high": 2 }
+  },
+
+  "tables": {
+    "top_players": [
+      { "player": "Niklas Rothaug", "pos": "Attacker", "min": 270, "g": 4, "a": 2, "rating": 100, "risk": "Average" },
+      { "player": "Player X", "pos": "Attacker", "min": 180, "g": 3, "a": 0, "rating": 94, "risk": "High" }
+    ]
+  }
+}
